@@ -195,7 +195,7 @@ Publish the website in the given URL.
 
 ## OUTPUT:
 
-<img width="998" height="522" alt="Screenshot 2026-12-02 193733" src="https://github.com/user-attachments/assets/1f4a53cd-69a7-426b-a9d5-47567a3389ec" />
+<img width="998" height="522" alt="Screenshot 2026-12-02 193733" src="https://github.com/user-attachments/assets/e6fffc2b-1529-4232-8122-0a024c0e4313" />
 
 
 ## RESULT:
